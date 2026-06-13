@@ -49,27 +49,6 @@ The dashboard enables users to explore attrition patterns through interactive fi
 
 IBM HR Employee Attrition Dataset
 
-## Project Structure
-
-
-HR-Employee-Attrition-Dashboard
-│
-├── Dataset
-│   └── WA_Fn-UseC_-HR-Employee-Attrition.csv
-│
-├── Dashboard
-│   └── HR_Attrition_Dashboard.twbx
-│
-├── Images
-│   └── Dashboard_Screenshot.png
-│
-└── README.md
-
-
-## Dashboard Preview
-
-![Dashboard Preview](Images/Dashboard_Screenshot.png)
-
 ## Author
 
 **Snigdha Devulapalli**
